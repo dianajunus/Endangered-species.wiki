@@ -8,10 +8,10 @@ oleme olnud vabatahtlikud ja aidanud abivajajad.
 
 Veebilehe disaini osas oli suur roll Diana P. ta oskab imeliselt hästi kombineerida värve, pilte ja olla pühendunud konkreetsele
 temaatikale. Diana S. on meist kolmest kõige innovatiivsem, ta alati leidis uusi lahendusi, kuidas lisada erievaid funktsioone 
-meie veebilehele ja hoida tiimi koos. Eddi aitas grammatilise poole pealt, ta küll pole professor, aga meist kolmest oskas,
+meie veebilehele ja hoida tiimi koos. Eddi aitas eesti keele grammatilise poole pealt, ta küll pole professor, aga meist kolmest oskas,
 ta seda kõige kõrvapärasemalt. Kuna veebileht on jaotatud nö kolmeks, siis igaüks tegeles enda osaga, aga täiendusi tegime 
 alati koos ja mis kõige meeldivam- päris elus, mitte veebis.
-kõik
+
 Kasutasime väga palju erinevaid allikaid, kui ka enda teadmisi ja oskusi. Siin on informatiivsed lingid:
 https://et.wikipedia.org/wiki/Metsunel
 https://lemmikloom.delfi.ee/artikkel/78528039/15-huvitavat-fakti-ninasarvikute-kohta
@@ -22,7 +22,7 @@ https://wwf.panda.org/
 https://defenders.org/
 https://www.iucn.org/support
 
-Lisasime, ka videosid:
+Lisasime, ka videoid:
 https://www.youtube.com/watch?v=Tss6HtHlLuw&ab_channel=WWFUK
 https://www.youtube.com/watch?v=m2dLI-z4ORw&t=3s&ab_channel=defendersofwildlife
 https://www.youtube.com/watch?v=0uf5e9vsXWo&ab_channel=IUCN%2CInternationalUnionforConservationofNature
