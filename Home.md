@@ -30,8 +30,8 @@ https://www.youtube.com/watch?v=0uf5e9vsXWo&ab_channel=IUCN%2CInternationalUnion
 Tänu selle grupitööle, leidsime üksteist ja suhtleme kindlast ka edasi.
 Väga tore ülesanne!
 
-Diana Prigozeva
-Diana Sramova
+Diana Prigozeva,
+Diana Sramova,
 Eddi Tsirkov
 
 
